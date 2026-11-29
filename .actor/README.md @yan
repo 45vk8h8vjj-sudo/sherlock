@@ -21,7 +21,7 @@ This Actor wraps the [Sherlock Project](https://sherlockproject.xyz/) to provide
 
 ```bash
 apify call YOUR_USERNAME/sherlock --input='{
-  "usernames": ["johndoe", "janedoe"]
+  "puspasofyan": ["johndoe", "janedoe"]
 }'
 ```
 
